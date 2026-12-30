@@ -3,7 +3,7 @@
 we used data from 30 volunteers in the walking, walking upstairs, walking downstairs, sitting, standing, and lying the Samsung Galaxy S using accelerometer and gyroscope rotation.
 ## What the script does
 merges the training and test set into the one table.replace activity numbers with descriptive activity names labels the columns with clear readable names and save a tidy dataset with the average of each variable per activity and volunteer.
-
+Keeps only the measurements for the mean and standard deviation
 ## How to run
 download and unzip the UCI HAR dataset in your R working directory. run_analysis.R in the same working directory.run the script in R. source("run_analysis.R")
 ## Output
